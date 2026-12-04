@@ -1,0 +1,10 @@
+.gradle/
+build/
+out/
+logs/
+config/db.properties
+*.pem
+*.class
+*.log
+.DS_Store
+Thumbs.db

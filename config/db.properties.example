@@ -1,0 +1,12 @@
+# SecureFile Portable MySQL Configuration
+# Copy or edit these values for each laptop's local MySQL instance,
+# or configure them from the "DB Settings" button in the GUI.
+# Environment variables (SECUREFILE_DB_HOST, SECUREFILE_DB_PORT,
+# SECUREFILE_DB_NAME, SECUREFILE_DB_USER, SECUREFILE_DB_PASS) override this file.
+
+db.enabled=true
+db.host=localhost
+db.port=3306
+db.name=securefile
+db.user=root
+db.password=
